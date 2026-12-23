@@ -31,8 +31,7 @@ Tenho **17 anos** e sou estudante de **Desenvolvimento de Sistemas no SENAI Coti
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
 </div>
-<br/>
-<br/>
+
 <div align="center">
   <blockquote>
     <em>"A única maneira de fazer um ótimo trabalho é amar o que você faz."</em> — <strong>Steve Jobs</strong>
