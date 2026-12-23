@@ -9,7 +9,7 @@
   [![SENAI Cotia](https://img.shields.io/badge/Tecnico-SENAI%20Cotia-0052D4?style=for-the-badge)](https://www.sp.senai.br/unidade/cotia/)
 </div>
 
-## 👋 Sobre mim
+##  Sobre mim
 
 Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecimentos em Python e estou desenvolvendo projetos para praticar programação e desenvolvimento web.
 
@@ -19,13 +19,13 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 - 🤝 Gosto de colaborar, compartilhar aprendizado e trabalhar em equipe.
 - 🌍 Inglês nível B2 e espanhol nível A1.
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,git,github,vscode&perline=8" alt="Tecnologias e ferramentas" />
 </div>
 
-## 🚀 Projetos em destaque
+##  Projetos em destaque
 
 | Projeto | Sobre | Tecnologias |
 |:--|:--|:--|
@@ -33,7 +33,7 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 | [**NewGlass-HTML5**](https://github.com/Arthur0duque-ds/NewGlass-HTML5) | Site de uma ótica, desenvolvido para praticar estruturação web e front-end. | HTML, CSS |
 | [**Jogo-De-Adivinha**](https://github.com/Arthur0duque-ds/Jogo-De-Adivinha) | Jogo interativo para praticar lógica de programação e interface web. | HTML, CSS, JavaScript |
 
-## 📊 GitHub
+##  GitHub
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Arthur0duque-ds&show_icons=true&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=0052D4&text_color=9FADBD&rank_icon=github" alt="Estatísticas do GitHub" />
@@ -47,7 +47,7 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 - Conceitos de APIs REST e integração com bancos de dados
 - Versionamento com Git e GitHub
 
-## 📫 Vamos conversar?
+##  Vamos conversar?
 
 Estou aberto a oportunidades, conexões e colaborações em projetos de tecnologia.
 
