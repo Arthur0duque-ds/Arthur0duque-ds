@@ -11,8 +11,8 @@
 
 Tenho **17 anos** e sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**.
 
-* 📚 Atualmente estou aprendendo os **fundamentos do desenvolvimento de software**, criação de interfaces e estruturação de código.
-* 🎯 **Objetivo:** Seguir carreira na área de programação, evoluir tecnicamente a cada projeto e contribuir com soluções eficientes.
+* 📚 Atualmente estou aprendendo os **fundamentos do desenvolvimento de software**, criação de interfaces e                   estruturação de código.
+* 🎯 **Objetivo:** Seguir carreira na área de programação, evoluir tecnicamente a cada projeto e contribuir com                 soluções eficientes.
 * 🤝 Aberto a conexões, dicas de estudo e colaborações em projetos de iniciantes.
 * 📊 **Excel** intermediário.
 * 🌎 **Inglês** B2 e **Espanhol** A1.
