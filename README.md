@@ -1,22 +1,4 @@
-<br clear="both">
-
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=header&reversal=true&text=Arthur%20Duque%20Silva&fontSize=45&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=-&strokeWidth=0&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=34e8eb"  />
-</div>
-
-###
-
-<br clear="both">
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arthur0duque-ds/Arthur0duque-ds/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arthur0duque-ds/Arthur0duque-ds/pacman-output/galaga-contribution-graph.svg?game=galaga">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Arthur0duque-ds/Arthur0duque-ds/pacman-output/galaga-contribution-graph.svg?game=galaga">
-</picture>
-
-###
-
-<p data-importer="text" align="left">Sou estudante de Desenvolvimento de Sistemas no SENAI Cotia e estou trilhando meu caminho para me tornar um desenvolvedor completo. Acredito que a melhor forma de aprender programação é colocando a mão na massa e resolvendo problemas reais.</p>
+Estudante de Desenvolvimento de Sistemas no SENAI Cotia.
 
 ###
 
