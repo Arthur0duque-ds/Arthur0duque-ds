@@ -19,7 +19,7 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 - 🤝 Gosto de colaborar, compartilhar aprendizado e trabalhar em equipe.
 - 🌍 Inglês nível B2 e espanhol nível A1.
 
-##  Tecnologias e ferramentas
+##  My Skills
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,git,github,vscode&perline=8" alt="Tecnologias e ferramentas" />
