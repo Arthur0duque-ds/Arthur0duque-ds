@@ -11,28 +11,27 @@
 
 ## 👋 Sobre mim
 
-Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**, com foco em transformar conhecimento em projetos práticos. Tenho interesse em desenvolvimento web, APIs, bancos de dados e na construção de interfaces claras e funcionais.
+Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecimentos em Python e estou desenvolvendo projetos para praticar programação e desenvolvimento web.
 
 - 🎯 Busco oportunidades de **estágio ou programa de aprendizagem** na área de tecnologia.
-- 💻 Aprendendo na prática: HTML, CSS, JavaScript, Python, Node.js, Express e MySQL.
-- 📈 Evoluindo diariamente por meio de projetos, estudos e desafios de programação.
+- 💻 Pratico HTML, CSS, JavaScript e Python em projetos e estudos.
+- 📈 Estou ampliando meus conhecimentos em APIs, bancos de dados e desenvolvimento web.
 - 🤝 Gosto de colaborar, compartilhar aprendizado e trabalhar em equipe.
 - 🌍 Inglês nível B2 e espanhol nível A1.
 
-## 🛠️ Tecnologias
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,nodejs,express,git,github,vscode&perline=10" alt="Tecnologias e ferramentas" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,git,github,vscode&perline=8" alt="Tecnologias e ferramentas" />
 </div>
 
 ## 🚀 Projetos em destaque
 
 | Projeto | Sobre | Tecnologias |
 |:--|:--|:--|
-| [**Curso_de_API**](https://github.com/Arthur0duque-ds/Curso_de_API) | API REST para gerenciamento de professores e cursos, com operações de cadastro e consulta. | JavaScript, Node.js, Express, MySQL |
-| [**NewGlass-HTML5**](https://github.com/Arthur0duque-ds/NewGlass-HTML5) | Projeto de site voltado para uma ótica, desenvolvido para praticar estruturação web e front-end. | HTML, CSS |
-| [**Api-usuario**](https://github.com/Arthur0duque-ds/Api-usuario) | API para estudo e prática de desenvolvimento de serviços com JavaScript. | JavaScript |
-| [**Jogo-De-Adivinha**](https://github.com/Arthur0duque-ds/Jogo-De-Adivinha) | Projeto interativo criado para praticar lógica de programação e interface web. | HTML, CSS, JavaScript |
+| [**KACLJ Leilões**](https://github.com/SENAI-Cotia/DS-SESI-2026-2-GP1-KACLJ) · [Ver site](https://senai-cotia.github.io/DS-SESI-2026-2-GP1-KACLJ/) | Projeto acadêmico em equipe no SENAI: site de apresentação de uma plataforma de leilões online. | HTML, CSS, JavaScript |
+| [**NewGlass-HTML5**](https://github.com/Arthur0duque-ds/NewGlass-HTML5) | Site de uma ótica, desenvolvido para praticar estruturação web e front-end. | HTML, CSS |
+| [**Jogo-De-Adivinha**](https://github.com/Arthur0duque-ds/Jogo-De-Adivinha) | Jogo interativo para praticar lógica de programação e interface web. | HTML, CSS, JavaScript |
 
 ## 📊 GitHub
 
@@ -43,11 +42,10 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**, com foco em tra
 
 ## 🌱 Atualmente estudando
 
-- Desenvolvimento de APIs REST
-- Integração entre aplicações e bancos de dados
-- Boas práticas de HTML, CSS e JavaScript
+- Desenvolvimento de sites com HTML, CSS e JavaScript
+- Prática de Python e lógica de programação
+- Conceitos de APIs REST e integração com bancos de dados
 - Versionamento com Git e GitHub
-- Fundamentamentos de Python e lógica de programação
 
 ## 📫 Vamos conversar?
 
