@@ -51,7 +51,7 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 Estou aberto a oportunidades, conexões e colaborações em projetos de tecnologia.
 
 <div align="center">
-  <a href="https://github.com/Arthur0duque-ds"><img src="https://img.shields.io/badge/Me%20conhe%C3%A7a%20no-GitHub-0052D4?style=for-the-badge&logo=github&logoColor=white" alt="Linkedin" /></a>
+  <a href="https://www.linkedin.com/in/arthur-duque-silva-085768458"><img src="https://img.shields.io/badge/Me%20conhe%C3%A7a%20no-LinkedIn-0052D4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </div>
 
 <div align="center">
