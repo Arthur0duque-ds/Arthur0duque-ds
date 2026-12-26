@@ -36,7 +36,6 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 ##  GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Arthur0duque-ds&show_icons=true&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=0052D4&text_color=9FADBD&rank_icon=github" alt="Estatísticas do GitHub" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthur0duque-ds&layout=compact&theme=transparent&hide_border=true&title_color=00BFFF&text_color=9FADBD" alt="Linguagens mais utilizadas" />
 </div>
 
@@ -52,7 +51,7 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 Estou aberto a oportunidades, conexões e colaborações em projetos de tecnologia.
 
 <div align="center">
-  <a href="https://github.com/Arthur0duque-ds"><img src="https://img.shields.io/badge/Me%20conhe%C3%A7a%20no-GitHub-0052D4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/Arthur0duque-ds"><img src="https://img.shields.io/badge/Me%20conhe%C3%A7a%20no-GitHub-0052D4?style=for-the-badge&logo=github&logoColor=white" alt="Linkedin" /></a>
 </div>
 
 <div align="center">
