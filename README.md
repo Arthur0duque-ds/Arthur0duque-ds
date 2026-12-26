@@ -30,7 +30,7 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 | Projeto | Sobre | Tecnologias |
 |:--|:--|:--|
 | [**KACLJ Leilões**](https://github.com/SENAI-Cotia/DS-SESI-2026-2-GP1-KACLJ) · [Ver site](https://senai-cotia.github.io/DS-SESI-2026-2-GP1-KACLJ/) | Projeto acadêmico em equipe no SENAI: site de apresentação de uma plataforma de leilões online. | HTML, CSS, JavaScript |
-| [**NewGlass-HTML5**](https://github.com/Arthur0duque-ds/NewGlass-HTML5) | Site de uma ótica, desenvolvido para praticar estruturação web e front-end. | HTML, CSS |
+| [**Jogo-da-forca-Python**](https://github.com/Arthur0duque-ds/Jogo-da-forca-Python) | Jogo da forca desenvolvido para praticar Python e lógica de programação. | Python |
 | [**Jogo-De-Adivinha**](https://github.com/Arthur0duque-ds/Jogo-De-Adivinha) | Jogo interativo para praticar lógica de programação e interface web. | HTML, CSS, JavaScript |
 
 ##  GitHub
