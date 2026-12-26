@@ -35,9 +35,6 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 
 ##  GitHub
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthur0duque-ds&layout=compact&theme=transparent&hide_border=true&title_color=00BFFF&text_color=9FADBD" alt="Linguagens mais utilizadas" />
-</div>
 
 ## 🌱 Atualmente estudando
 
