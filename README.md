@@ -22,7 +22,7 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI Cotia**. Tenho conhecime
 ##  My Skills
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,git,github,vscode&perline=8" alt="Tecnologias e ferramentas" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,json,postman,mysql,git,github,vscode&perline=10" alt="Tecnologias e ferramentas" />
 </div>
 
 ##  Projetos em destaque
